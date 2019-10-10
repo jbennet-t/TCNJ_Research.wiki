@@ -15,8 +15,10 @@ Designing PCBs and hardware for novel mHealth device, slated for future clinical
 ## Novel Kinematic Robot Teleoperation Control Scheme - CRoIS
 Individual research project centered around developing a novel 1-to-1 teleoperation control scheme for robotic appendages and humanoid robots. Central objective is to achieve a working kinematic control scheme while utilizing lower cost components and achieving equal or greater accuracy when compared to contemporary methods of robotic teleoperation. 
 ### What's In This Repository
+* 3D model files for test rig / joints
 * Testing code for wireless communication between control rig and robotic limb
 * Testing code for potentiometer based angle measurement
+* (To be added) More files teleoperation control rig and robotic limb
 * (To be added) Full code for running robotic limb
 * (To be added) Full code for teleoperation control rig
 * (To be added) Scan of diagrams and drawings, further documentation, final paper
