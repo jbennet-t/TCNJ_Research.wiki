@@ -23,6 +23,7 @@ Individual research project centered around developing a novel 1-to-1 teleoperat
 
 ## Force Augmenting Robotic Hand Exoskeleton 
 Developing PCB and associated hardware for robotic hand exoskeleton, utilizing six linear actuators to augment grip strength in conjunction with force-sensing resistors. Projected intended to help individuals with reduced grip strength due to age/illness.
+### What's In This Repository
 * Eagle PCB board and schematic files for main board
 * (To be added) Code for exoskeleton
 * (To be added) Documentation, diagrams, final paper
